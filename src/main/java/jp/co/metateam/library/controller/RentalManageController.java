@@ -34,6 +34,6 @@ public class RentalManageController {
         // 貸出登録画面に遷移
         model.addAttribute("rentalManageDto", new RentalManageDto());
         
-        return "/rental/add";
+        return "rental/add";
     }
 }
