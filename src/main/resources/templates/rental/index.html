@@ -27,10 +27,10 @@
                                 <div th:text="*{stock.id}"></div>
                             </td>
                             <td th:switch="*{status}">
-                                <div th:case=0 th:text="貸出待ち"></div>
-                                <div th:case=1 th:text="貸出中"></div>
-                                <div th:case=2 th:text="返却済み"></div>
-                                <div th:case=3 th:text="キャンセル"></div>
+                                <div th:case="'0'" th:text="'貸出待ち'"></div>
+                                <div th:case="'1'" th:text="'貸出中'"></div>
+                                <div th:case="'2'" th:text="'返却済み'"></div>
+                                <div th:case="'3'" th:text="'キャンセル'"></div>
                             </td>
                             <td>
                                 <div th:text="${'利用者：' + rentalManage.account.name}"></div>
